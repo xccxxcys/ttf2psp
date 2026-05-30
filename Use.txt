@@ -1,0 +1,8 @@
+sanschinese.ttf
+python ttf2psp.py sanschinese.ttf output.zip --pixel-mode --fix-height auto --shift "gpqyj:12" --crop
+
+papychinese.ttf
+python ttf2psp.py papychinese.ttf output.zip --pixel-mode --fix-height auto --shift "g:6,pqy:9,j:15,no:-3" --crop
+
+utfont.ttf
+python ttf2psp.py utfont.ttf output.zip --pixel-mode --fix-height auto --crop  --shift "gpqyj:6"
